@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fake Review Detector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <header class="top">
+      <div class="brand">
+        <div class="logo">🕵️</div>
+        <div>
+          <h1>Fake Review Detector</h1>
+          <p class="sub">Paste review text and detect if it looks Fake or Genuine.</p>
+        </div>
+      </div>
+      <div class="chip">ML + TF-IDF</div>
+    </header>
+
+    <main class="card">
+      <label for="reviewText" class="label">Enter Review Text</label>
+
+      <textarea id="reviewText" placeholder="Example: Delivery was fast and product quality is really good. Totally satisfied."></textarea>
+
+      <div class="actions">
+        <button id="checkBtn" class="btn primary">Check Review</button>
+        <button id="clearBtn" class="btn ghost">Clear</button>
+      </div>
+
+      <div id="resultBox" class="result hidden">
+        <div id="resultBadge" class="badge">...</div>
+        <p id="resultText" class="resultText">...</p>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <span>Made by Team • Fake Review Detection</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
